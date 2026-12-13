@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f3ee"/>
+  <circle cx="920" cy="315" r="250" fill="#dce4d9"/>
+  <circle cx="920" cy="315" r="170" fill="#c87955" opacity=".85"/>
+  <circle cx="920" cy="315" r="110" fill="#435f52"/>
+  <text x="95" y="120" fill="#435f52" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">FULL STACK DEVELOPER · PRODUCT EXPLORER</text>
+  <text x="90" y="305" fill="#1d2825" font-family="Georgia,serif" font-size="106">David Khadka</text>
+  <text x="95" y="385" fill="#59675e" font-family="Georgia,serif" font-size="40" font-style="italic">Ideas, made to move forward.</text>
+  <text x="95" y="545" fill="#69756d" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">BUILDING WITH CURIOSITY</text>
+</svg>

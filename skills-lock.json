@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "anti-slop": {
+      "commit": "7331a3326161b57f3cbae85902cdcf018478a975",
+      "computedHash": "f0451dd0b6e74b2aabeda8c54debd01f14356f0cc9e4b83a5c11cb0732d7eeb4",
+      "skillPath": "skills/anti-slop/SKILL.md",
+      "source": "molveau/skills",
+      "sourceType": "github"
+    },
+    "motion": {
+      "commit": "7331a3326161b57f3cbae85902cdcf018478a975",
+      "computedHash": "893aeff9f263902b70aea846fd9dbaf3e925c40b27feb7bdd1515dc1f09936af",
+      "skillPath": "skills/motion/SKILL.md",
+      "source": "molveau/skills",
+      "sourceType": "github"
+    },
+    "ui": {
+      "commit": "7331a3326161b57f3cbae85902cdcf018478a975",
+      "computedHash": "8b447f40a932fbf0d0b8fa2c2bca494bdea5af8b68450944495d7dc63306e7c7",
+      "skillPath": "skills/ui/SKILL.md",
+      "source": "molveau/skills",
+      "sourceType": "github"
+    },
+    "ux": {
+      "commit": "7331a3326161b57f3cbae85902cdcf018478a975",
+      "computedHash": "a73e2d5360e5461b8c619d744866d0837e97677fcf2b4dcb19369f7c3f0b365f",
+      "skillPath": "skills/ux/SKILL.md",
+      "source": "molveau/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
